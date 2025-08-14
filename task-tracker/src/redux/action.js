@@ -1,0 +1,21 @@
+export const ADD_TASK = 'ADD_TASK';
+export const TOGGLE_TASK = 'TOGGLE_TASK';
+export const DELETE_TASK = 'DELETE_TASK';
+export const UPDATE_TASK = 'UPDATE_TASK';
+export const SET_FILTER = 'SET_FILTER';
+export const SET_SEARCH_QUERY = 'SET_SEARCH_QUERY';
+export const REORDER_TASKS = 'REORDER_TASKS';
+export const IMPORT_TASKS = 'IMPORT_TASKS';
+export const UNDO_ACTION = 'UNDO_ACTION';
+export const REDO_ACTION = 'REDO_ACTION';
+
+export const addTask = (task) => ({ type: ADD_TASK, payload: task });
+export const toggleTask = (id) => ({ type: TOGGLE_TASK, payload: id });
+export const deleteTask = (id) => ({ type: DELETE_TASK, payload: id });
+export const updateTask = (task) => ({ type: UPDATE_TASK, payload: task });
+export const setFilter = (filter) => ({ type: SET_FILTER, payload: filter });
+export const setSearchQuery = (query) => ({ type: SET_SEARCH_QUERY, payload: query });
+export const reorderTasks = (tasks) => ({ type: REORDER_TASKS, payload: tasks });
+export const importTasks = (tasks) => ({ type: IMPORT_TASKS, payload: tasks });
+export const undoAction = () => ({ type: UNDO_ACTION });
+export const redoAction = () => ({ type: REDO_ACTION });
